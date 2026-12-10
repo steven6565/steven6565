@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="heroTitle heroDesc">
+<title id="heroTitle">Suhail Majid Butt — independent developer and script writer</title>
+<desc id="heroDesc">An animated introduction: a typed greeting, a rising name reveal, cycling roles, a floating holographic portrait and location details.</desc>
+<defs>
+<style>
+__FONTS__
+text{ -webkit-font-smoothing:antialiased; text-rendering:geometricPrecision; }
+.display{font-family:'Space Grotesk','Segoe UI',Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,monospace}
+.hero-float{transform-box:view-box;transform-origin:940px 349px;animation:heroFloat 7s ease-in-out 1.3s infinite}
+.hero-halo{transform-box:view-box;transform-origin:940px 349px;animation:heroHalo 9s ease-in-out infinite}
+.hero-spin{transform-box:view-box;transform-origin:940px 349px;animation:heroSpin 46s linear infinite}
+.hero-spin-rev{transform-box:view-box;transform-origin:940px 349px;animation:heroSpin 62s linear infinite reverse}
+.hero-type{animation:heroType 1.15s steps(13,end) .35s both}
+.hero-caret-wrap{transform-box:view-box;transform-origin:0 0;animation:heroCaret 1.15s steps(13,end) .35s both}
+.hero-caret{animation:heroBlink 1.05s step-end 1.65s infinite}
+.hero-rise-a{animation:heroRise 1s cubic-bezier(.16,.84,.28,1) .5s both}
+.hero-rise-b{animation:heroRise 1s cubic-bezier(.16,.84,.28,1) .66s both}
+.hero-role{opacity:0;animation:heroRole 16s linear 1.35s infinite}
+.hero-role.r1{opacity:1;animation-delay:1.35s}
+.hero-role.r2{animation-delay:5.35s}
+.hero-role.r3{animation-delay:9.35s}
+.hero-role.r4{animation-delay:13.35s}
+.hero-p{animation:heroParticle 8s ease-in-out infinite alternate}
+.hero-breathe{animation:heroBreathe 7s ease-in-out infinite alternate}
+.hero-tag{animation:heroFade .9s ease-out 1.05s both}
+.hero-loc{animation:heroFade .9s ease-out 1.2s both}
+@keyframes heroFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+@keyframes heroHalo{0%,100%{opacity:.55;transform:scale(.97)}50%{opacity:.9;transform:scale(1.04)}}
+@keyframes heroSpin{to{transform:rotate(360deg)}}
+@keyframes heroType{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes heroCaret{from{transform:translateX(0)}to{transform:translateX(182px)}}
+@keyframes heroBlink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes heroRise{from{transform:translateY(128px)}to{transform:translateY(0)}}
+@keyframes heroRole{0%{opacity:0;transform:translateY(9px)}2.2%{opacity:1;transform:translateY(0)}23%{opacity:1;transform:translateY(0)}25%{opacity:0;transform:translateY(-9px)}100%{opacity:0;transform:translateY(-9px)}}
+@keyframes heroParticle{from{transform:translateY(0);opacity:.25}to{transform:translateY(-14px);opacity:.9}}
+@keyframes heroBreathe{from{opacity:.35}to{opacity:.7}}
+@keyframes heroFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){.hero-float,.hero-halo,.hero-spin,.hero-spin-rev,.hero-type,.hero-caret-wrap,.hero-caret,.hero-rise-a,.hero-rise-b,.hero-role,.hero-p,.hero-breathe,.hero-tag,.hero-loc{animation:none!important}.hero-role{opacity:0}.hero-role.r1{opacity:1}.hero-caret-wrap{display:none}}
+</style>
+<radialGradient id="heroBlue" cx="30%" cy="20%" r="75%"><stop offset="0" stop-color="#247BFF" stop-opacity=".34"/><stop offset=".55" stop-color="#247BFF" stop-opacity=".08"/><stop offset="1" stop-color="#247BFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="heroCrim" cx="70%" cy="80%" r="70%"><stop offset="0" stop-color="#FF354F" stop-opacity=".3"/><stop offset=".6" stop-color="#FF354F" stop-opacity=".07"/><stop offset="1" stop-color="#FF354F" stop-opacity="0"/></radialGradient>
+<linearGradient id="heroName" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".62" stop-color="#F1F5FF"/><stop offset="1" stop-color="#A8B6D1"/></linearGradient>
+<linearGradient id="heroLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#247BFF" stop-opacity=".9"/><stop offset=".5" stop-color="#F8FAFC" stop-opacity=".22"/><stop offset="1" stop-color="#FF354F" stop-opacity=".8"/></linearGradient>
+<linearGradient id="heroEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#247BFF" stop-opacity=".7"/><stop offset=".45" stop-color="#247BFF" stop-opacity="0"/><stop offset=".55" stop-color="#FF354F" stop-opacity="0"/><stop offset="1" stop-color="#FF354F" stop-opacity=".7"/></linearGradient>
+<linearGradient id="heroChip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#247BFF"/><stop offset="1" stop-color="#FF354F"/></linearGradient>
+<radialGradient id="heroAura" cx="50%" cy="50%" r="50%"><stop offset=".4" stop-color="#247BFF" stop-opacity=".26"/><stop offset=".72" stop-color="#247BFF" stop-opacity=".08"/><stop offset="1" stop-color="#247BFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="heroAura2" cx="50%" cy="50%" r="50%"><stop offset=".35" stop-color="#FF354F" stop-opacity=".2"/><stop offset="1" stop-color="#FF354F" stop-opacity="0"/></radialGradient>
+<pattern id="heroDots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.4" cy="1.4" r="1.15" fill="#94A3B8" opacity=".17"/></pattern>
+<pattern id="heroGrid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#C7D2FE" stroke-opacity=".045" stroke-width="1"/></pattern>
+<clipPath id="heroClipA"><rect x="54" y="222" width="700" height="112"/></clipPath>
+<clipPath id="heroClipB"><rect x="54" y="330" width="700" height="112"/></clipPath>
+</defs>
+
+<rect width="1200" height="640" fill="#070B16"/>
+<rect width="1200" height="640" fill="url(#heroGrid)"/>
+<ellipse cx="150" cy="80" rx="620" ry="440" fill="url(#heroBlue)"/>
+<ellipse cx="1080" cy="620" rx="520" ry="400" fill="url(#heroCrim)"/>
+<rect width="1200" height="640" fill="url(#heroDots)" opacity=".72"/>
+
+<g class="hero-p" style="animation-delay:0s"><circle cx="336" cy="116" r="1.7" fill="#8FB8FF"/></g>
+<g class="hero-p" style="animation-delay:.8s"><circle cx="516" cy="74" r="1.2" fill="#F8FAFC" opacity=".7"/></g>
+<g class="hero-p" style="animation-delay:1.7s"><circle cx="668" cy="182" r="2" fill="#247BFF"/></g>
+<g class="hero-p" style="animation-delay:.4s"><circle cx="1134" cy="154" r="1.5" fill="#FF6B7E"/></g>
+<g class="hero-p" style="animation-delay:2.2s"><circle cx="1048" cy="606" r="2.2" fill="#FF354F" opacity=".8"/></g>
+<g class="hero-p" style="animation-delay:1.2s"><circle cx="742" cy="584" r="1.4" fill="#F8FAFC" opacity=".55"/></g>
+<g class="hero-p" style="animation-delay:2.8s"><circle cx="58" cy="424" r="1.5" fill="#247BFF" opacity=".8"/></g>
+<g class="hero-p" style="animation-delay:.9s"><circle cx="402" cy="606" r="1.2" fill="#94A3B8"/></g>
+
+<path d="M64 108H176" stroke="url(#heroLine)" stroke-width="1" opacity=".65"/>
+<path d="M64 108h12" stroke="#247BFF" stroke-width="3"/>
+
+<g>
+<rect x="64" y="48" width="40" height="40" rx="12" fill="#101827" stroke="url(#heroChip)" stroke-width="1.2"/>
+<text x="84" y="73" class="display" font-size="11" font-weight="700" letter-spacing=".4" fill="#F8FAFC" text-anchor="middle">SMB</text>
+<text x="118" y="64" class="display" font-size="10.5" font-weight="600" letter-spacing="2.8" fill="#F8FAFC">SUHAIL MAJID BUTT</text>
+<text x="118" y="80" class="mono" font-size="7.6" letter-spacing="1.4" fill="#94A3B8">INDEPENDENT DEVELOPER / SCRIPT WRITER</text>
+</g>
+<g opacity=".82">
+<text x="1136" y="62" text-anchor="end" class="mono" font-size="9.5" letter-spacing="2.3" fill="#94A3B8">PORTFOLIO / 2026</text>
+<text x="1136" y="78" text-anchor="end" class="mono" font-size="8.5" letter-spacing="1.6" fill="#7C8CA4">DESIGN SYSTEM 01</text>
+</g>
+
+<g class="hero-type"><text x="64" y="152" class="mono" font-size="24" letter-spacing=".2" fill="#247BFF">Hello, World!</text></g>
+<g class="hero-caret-wrap"><rect class="hero-caret" x="64" y="126" width="2.5" height="30" fill="#FF354F"/></g>
+
+<g clip-path="url(#heroClipA)"><text class="display hero-rise-a" x="60" y="314" font-size="112" font-weight="700" letter-spacing="-5" fill="url(#heroName)">SUHAIL</text></g>
+<g clip-path="url(#heroClipB)"><text class="display hero-rise-b" x="60" y="422" font-size="112" font-weight="700" letter-spacing="-5" fill="url(#heroName)">MAJID BUTT</text></g>
+<rect x="610" y="404" width="15" height="15" rx="3" fill="url(#heroChip)"/>
+<path d="M64 447H246" stroke="url(#heroLine)" stroke-width="1" opacity=".55"/>
+
+<text x="64" y="478" class="mono" font-size="8.6" letter-spacing="2.2" fill="#7C8CA4">CURRENTLY /</text>
+<rect x="60" y="488" width="364" height="50" rx="25" fill="#101827" fill-opacity=".86" stroke="#F8FAFC" stroke-opacity=".09"/>
+<rect x="60" y="488" width="3" height="50" rx="1.5" fill="url(#heroChip)"/>
+<g class="mono">
+<text class="hero-role r1" x="82" y="520" font-size="19" fill="#F8FAFC">Software Developer</text>
+<text class="hero-role r2" x="82" y="520" font-size="19" fill="#F8FAFC">AI Application Builder</text>
+<text class="hero-role r3" x="82" y="520" font-size="19" fill="#F8FAFC">Automation Developer</text>
+<text class="hero-role r4" x="82" y="520" font-size="19" fill="#F8FAFC">Creative Technologist</text>
+</g>
+<circle cx="396" cy="513" r="3" fill="#247BFF"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></circle>
+
+<text class="display hero-tag" x="64" y="568" font-size="18.5" letter-spacing=".1" fill="#94A3B8">Turning ideas into intelligent digital experiences.</text>
+<g class="hero-loc">
+<path d="M67 600c-4.4 0-8 3.5-8 7.9 0 5.9 8 13.1 8 13.1s8-7.2 8-13.1c0-4.4-3.6-7.9-8-7.9z" fill="none" stroke="#247BFF" stroke-width="1.3"/>
+<circle cx="67" cy="607.5" r="2.6" fill="#FF354F"/>
+<text x="86" y="612" class="mono" font-size="11.5" letter-spacing=".2" fill="#94A3B8">Kishtwar, Jammu &amp; Kashmir, India</text>
+<text x="86" y="626" class="mono" font-size="8.5" letter-spacing="1.3" fill="#7C8CA4">33.31°N / 75.76°E · IST UTC+5:30</text>
+</g>
+
+<path d="M64 640V620H1136V640" fill="none" stroke="url(#heroEdge)" stroke-width="1" opacity=".45"/>
+
+<g>
+<circle cx="940" cy="349" r="244" fill="url(#heroAura)" class="hero-halo"/>
+<circle cx="1030" cy="456" r="170" fill="url(#heroAura2)" opacity=".7"/>
+<g class="hero-spin" fill="none">
+<circle cx="940" cy="349" r="252" stroke="#247BFF" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 10"/>
+<circle cx="940" cy="349" r="268" stroke="#FF354F" stroke-opacity=".18" stroke-width="1" stroke-dasharray="1 16"/>
+</g>
+<g class="hero-spin-rev" fill="none">
+<circle cx="940" cy="349" r="236" stroke="#F8FAFC" stroke-opacity=".12" stroke-width="1" stroke-dasharray="36 240"/>
+</g>
+<circle cx="940" cy="349" r="282" fill="none" stroke="url(#heroLine)" stroke-opacity=".25" stroke-width="1"/>
+<g class="hero-float">
+<image href="data:image/png;base64,__ID_B64__" x="690" y="-6" width="500" height="600" preserveAspectRatio="xMidYMid meet"/>
+</g>
+<g fill="none" stroke="#94A3B8" stroke-opacity=".38" stroke-width="1">
+<path d="M686 96v-22h22"/><path d="M1194 96v-22h-22"/><path d="M686 604v22h22"/><path d="M1194 604v22h-22"/>
+</g>
+<g class="mono" fill="#94A3B8">
+<text x="1120" y="106" text-anchor="end" font-size="8.6" letter-spacing="1.9" opacity=".75">PORTRAIT / 001</text>
+<text x="1120" y="120" text-anchor="end" font-size="7.6" letter-spacing="1.4" fill="#7C8CA4">ALPHA · VERIFIED</text>
+<text x="1180" y="452" font-size="8" letter-spacing="1.8" fill="#7C8CA4" transform="rotate(-90 1180 452)">SIGNAL / ONLINE</text>
+</g>
+<g opacity=".9">
+<circle cx="700" cy="196" r="3" fill="#247BFF"/>
+<circle cx="1188" cy="318" r="2.4" fill="#FF354F"/>
+<circle cx="1122" cy="566" r="2" fill="#F8FAFC" opacity=".7"/>
+</g>
+</g>
+
+<g opacity=".14" class="hero-breathe">
+<text x="1170" y="704" text-anchor="end" class="display" font-size="150" font-weight="700" letter-spacing="-8" fill="none" stroke="#94A3B8" stroke-width="1">SMB</text>
+</g>
+</svg>

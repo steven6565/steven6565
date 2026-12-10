@@ -1,0 +1,922 @@
+{
+  "generated": "2026-12-10",
+  "passed": 183,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "required files present",
+      "ok": true,
+      "detail": "17 files"
+    },
+    {
+      "name": "template exists: about-life.svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "template exists: connect.svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "template exists: hero.svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "template exists: id-dashboard.svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "template exists: stack.svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PNG id.png: size, alpha, transparency, weight",
+      "ok": true,
+      "detail": "1000x1200, alpha (0, 255), clear 51%, 66 KiB"
+    },
+    {
+      "name": "PNG right_pointing.png: size, alpha, transparency, weight",
+      "ok": true,
+      "detail": "1300x1000, alpha (0, 255), clear 64%, 65 KiB"
+    },
+    {
+      "name": "hero: XML parses",
+      "ok": true,
+      "detail": "1200x640"
+    },
+    {
+      "name": "hero: root is SVG with expected canvas",
+      "ok": true,
+      "detail": "1200x640 viewBox 0 0 1200 640"
+    },
+    {
+      "name": "hero: text stays inside the canvas",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: no script",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: no foreignObject",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: no iframe/object/embed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: no inline event handlers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: zero external URLs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: images are embedded PNG data",
+      "ok": true,
+      "detail": "1 image(s)"
+    },
+    {
+      "name": "hero: all href values are local or embedded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: embedded WOFF2 fonts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: Space Grotesk + JetBrains Mono declared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: embedded fonts decode and match subsets",
+      "ok": true,
+      "detail": "jetbrains-mono-subset.woff2, space-grotesk-subset.woff2"
+    },
+    {
+      "name": "hero: embedded PNGs match known assets",
+      "ok": true,
+      "detail": "id.png"
+    },
+    {
+      "name": "hero: IDs are unique",
+      "ok": true,
+      "detail": "14 ids"
+    },
+    {
+      "name": "hero: IDs use the hero* namespace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: IDs do not collide with other SVGs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: all internal references resolve",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: reduced-motion block present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: animation keyframes present",
+      "ok": true,
+      "detail": "11 keyframes"
+    },
+    {
+      "name": "hero: no @import",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: closed svg document",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero: weight under 700 KiB",
+      "ok": true,
+      "detail": "169.0 KiB"
+    },
+    {
+      "name": "about-life: XML parses",
+      "ok": true,
+      "detail": "1200x700"
+    },
+    {
+      "name": "about-life: root is SVG with expected canvas",
+      "ok": true,
+      "detail": "1200x700 viewBox 0 0 1200 700"
+    },
+    {
+      "name": "about-life: text stays inside the canvas",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: no script",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: no foreignObject",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: no iframe/object/embed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: no inline event handlers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: zero external URLs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: images are embedded PNG data",
+      "ok": true,
+      "detail": "0 image(s)"
+    },
+    {
+      "name": "about-life: all href values are local or embedded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: embedded WOFF2 fonts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: Space Grotesk + JetBrains Mono declared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: embedded fonts decode and match subsets",
+      "ok": true,
+      "detail": "jetbrains-mono-subset.woff2, space-grotesk-subset.woff2"
+    },
+    {
+      "name": "about-life: embedded PNGs match known assets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: IDs are unique",
+      "ok": true,
+      "detail": "10 ids"
+    },
+    {
+      "name": "about-life: IDs use the about* namespace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: IDs do not collide with other SVGs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: all internal references resolve",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: reduced-motion block present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: animation keyframes present",
+      "ok": true,
+      "detail": "6 keyframes"
+    },
+    {
+      "name": "about-life: no @import",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: closed svg document",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about-life: weight under 700 KiB",
+      "ok": true,
+      "detail": "84.9 KiB"
+    },
+    {
+      "name": "stack: XML parses",
+      "ok": true,
+      "detail": "1200x760"
+    },
+    {
+      "name": "stack: root is SVG with expected canvas",
+      "ok": true,
+      "detail": "1200x760 viewBox 0 0 1200 760"
+    },
+    {
+      "name": "stack: text stays inside the canvas",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: no script",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: no foreignObject",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: no iframe/object/embed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: no inline event handlers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: zero external URLs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: images are embedded PNG data",
+      "ok": true,
+      "detail": "0 image(s)"
+    },
+    {
+      "name": "stack: all href values are local or embedded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: embedded WOFF2 fonts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: Space Grotesk + JetBrains Mono declared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: embedded fonts decode and match subsets",
+      "ok": true,
+      "detail": "jetbrains-mono-subset.woff2, space-grotesk-subset.woff2"
+    },
+    {
+      "name": "stack: embedded PNGs match known assets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: IDs are unique",
+      "ok": true,
+      "detail": "14 ids"
+    },
+    {
+      "name": "stack: IDs use the stack* namespace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: IDs do not collide with other SVGs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: all internal references resolve",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: reduced-motion block present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: animation keyframes present",
+      "ok": true,
+      "detail": "5 keyframes"
+    },
+    {
+      "name": "stack: no @import",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: closed svg document",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stack: weight under 700 KiB",
+      "ok": true,
+      "detail": "100.9 KiB"
+    },
+    {
+      "name": "id-dashboard: XML parses",
+      "ok": true,
+      "detail": "1200x820"
+    },
+    {
+      "name": "id-dashboard: root is SVG with expected canvas",
+      "ok": true,
+      "detail": "1200x820 viewBox 0 0 1200 820"
+    },
+    {
+      "name": "id-dashboard: text stays inside the canvas",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: no script",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: no foreignObject",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: no iframe/object/embed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: no inline event handlers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: zero external URLs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: images are embedded PNG data",
+      "ok": true,
+      "detail": "1 image(s)"
+    },
+    {
+      "name": "id-dashboard: all href values are local or embedded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: embedded WOFF2 fonts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: Space Grotesk + JetBrains Mono declared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: embedded fonts decode and match subsets",
+      "ok": true,
+      "detail": "jetbrains-mono-subset.woff2, space-grotesk-subset.woff2"
+    },
+    {
+      "name": "id-dashboard: embedded PNGs match known assets",
+      "ok": true,
+      "detail": "id.png"
+    },
+    {
+      "name": "id-dashboard: IDs are unique",
+      "ok": true,
+      "detail": "21 ids"
+    },
+    {
+      "name": "id-dashboard: IDs use the idc* namespace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: IDs do not collide with other SVGs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: all internal references resolve",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: reduced-motion block present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: animation keyframes present",
+      "ok": true,
+      "detail": "7 keyframes"
+    },
+    {
+      "name": "id-dashboard: no @import",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: closed svg document",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "id-dashboard: weight under 700 KiB",
+      "ok": true,
+      "detail": "178.7 KiB"
+    },
+    {
+      "name": "connect: XML parses",
+      "ok": true,
+      "detail": "1200x520"
+    },
+    {
+      "name": "connect: root is SVG with expected canvas",
+      "ok": true,
+      "detail": "1200x520 viewBox 0 0 1200 520"
+    },
+    {
+      "name": "connect: text stays inside the canvas",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: no script",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: no foreignObject",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: no iframe/object/embed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: no inline event handlers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: zero external URLs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: images are embedded PNG data",
+      "ok": true,
+      "detail": "1 image(s)"
+    },
+    {
+      "name": "connect: all href values are local or embedded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: embedded WOFF2 fonts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: Space Grotesk + JetBrains Mono declared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: embedded fonts decode and match subsets",
+      "ok": true,
+      "detail": "jetbrains-mono-subset.woff2, space-grotesk-subset.woff2"
+    },
+    {
+      "name": "connect: embedded PNGs match known assets",
+      "ok": true,
+      "detail": "right_pointing.png"
+    },
+    {
+      "name": "connect: IDs are unique",
+      "ok": true,
+      "detail": "13 ids"
+    },
+    {
+      "name": "connect: IDs use the cx* namespace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: IDs do not collide with other SVGs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: all internal references resolve",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: reduced-motion block present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: animation keyframes present",
+      "ok": true,
+      "detail": "8 keyframes"
+    },
+    {
+      "name": "connect: no @import",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: closed svg document",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "connect: weight under 700 KiB",
+      "ok": true,
+      "detail": "166.1 KiB"
+    },
+    {
+      "name": "total SVG payload under 2.5 MiB",
+      "ok": true,
+      "detail": "699.6 KiB"
+    },
+    {
+      "name": "hero role visible at t=0s",
+      "ok": true,
+      "detail": "role 1"
+    },
+    {
+      "name": "hero role visible at t=2s",
+      "ok": true,
+      "detail": "role 1"
+    },
+    {
+      "name": "hero role visible at t=5s",
+      "ok": true,
+      "detail": "role 1"
+    },
+    {
+      "name": "hero role visible at t=9s",
+      "ok": true,
+      "detail": "role 2"
+    },
+    {
+      "name": "hero role visible at t=13s",
+      "ok": true,
+      "detail": "role 3"
+    },
+    {
+      "name": "about slide visible at t=0s",
+      "ok": true,
+      "detail": "slide 1"
+    },
+    {
+      "name": "about slide visible at t=2s",
+      "ok": true,
+      "detail": "slide 1"
+    },
+    {
+      "name": "about slide visible at t=5s",
+      "ok": true,
+      "detail": "slide 2"
+    },
+    {
+      "name": "about slide visible at t=9s",
+      "ok": true,
+      "detail": "slide 3"
+    },
+    {
+      "name": "about slide visible at t=13s",
+      "ok": true,
+      "detail": "slide 1"
+    },
+    {
+      "name": "hero cycles four roles",
+      "ok": true,
+      "detail": "4 roles"
+    },
+    {
+      "name": "about cycles three slides",
+      "ok": true,
+      "detail": "3 slides"
+    },
+    {
+      "name": "README has exactly five images",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "README uses all five relative ?v=1 SVG paths",
+      "ok": true,
+      "detail": "./assets/hero.svg?v=1, ./assets/about-life.svg?v=1, ./assets/stack.svg?v=1, ./assets/id-dashboard.svg?v=1, ./assets/connect.svg?v=1"
+    },
+    {
+      "name": "README image sources are local",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README images have alt text",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README GitHub link present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README LinkedIn link present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README email link present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README has no scripts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README has no stats widgets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README has no featured projects section",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README has no unverified Instagram link",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README keeps verified-data footnote",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README is not the old boilerplate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview references five ?v=1 SVGs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview theme toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview viewport controls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview reduced-motion CSS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview has no external scripts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview has no external images",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview links to GitHub/LinkedIn/email",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview names all five sections",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "font coverage: space-grotesk-subset.woff2",
+      "ok": true,
+      "detail": "71 glyphs"
+    },
+    {
+      "name": "font coverage: jetbrains-mono-subset.woff2",
+      "ok": true,
+      "detail": "71 glyphs"
+    },
+    {
+      "name": "contrast #F8FAFC on #070B16 >= 4.5",
+      "ok": true,
+      "detail": "18.78:1"
+    },
+    {
+      "name": "contrast #F8FAFC on #101827 >= 4.5",
+      "ok": true,
+      "detail": "16.98:1"
+    },
+    {
+      "name": "contrast #94A3B8 on #101827 >= 4.5",
+      "ok": true,
+      "detail": "6.93:1"
+    },
+    {
+      "name": "contrast #CBD5E1 on #101827 >= 4.5",
+      "ok": true,
+      "detail": "11.97:1"
+    },
+    {
+      "name": "contrast #7C8CA4 on #101827 >= 4.5",
+      "ok": true,
+      "detail": "5.20:1"
+    },
+    {
+      "name": "contrast #7A8AA2 on #0E1729 >= 4.5",
+      "ok": true,
+      "detail": "5.10:1"
+    },
+    {
+      "name": "contrast #8FB8FF on #101827 >= 4.5",
+      "ok": true,
+      "detail": "8.86:1"
+    },
+    {
+      "name": "contrast #FF8E9D on #101827 >= 4.5",
+      "ok": true,
+      "detail": "8.13:1"
+    },
+    {
+      "name": "contrast #247BFF on #070B16 >= 4.5",
+      "ok": true,
+      "detail": "5.01:1"
+    },
+    {
+      "name": "hero: render 1200px",
+      "ok": true,
+      "detail": "1200x640, spread 242"
+    },
+    {
+      "name": "hero: render 390px",
+      "ok": true,
+      "detail": "390x208, spread 241"
+    },
+    {
+      "name": "hero: static fallback renders",
+      "ok": true,
+      "detail": "spread 242"
+    },
+    {
+      "name": "about-life: render 1200px",
+      "ok": true,
+      "detail": "1200x700, spread 241"
+    },
+    {
+      "name": "about-life: render 390px",
+      "ok": true,
+      "detail": "390x228, spread 237"
+    },
+    {
+      "name": "about-life: static fallback renders",
+      "ok": true,
+      "detail": "spread 241"
+    },
+    {
+      "name": "stack: render 1200px",
+      "ok": true,
+      "detail": "1200x760, spread 247"
+    },
+    {
+      "name": "stack: render 390px",
+      "ok": true,
+      "detail": "390x247, spread 240"
+    },
+    {
+      "name": "stack: static fallback renders",
+      "ok": true,
+      "detail": "spread 247"
+    },
+    {
+      "name": "id-dashboard: render 1200px",
+      "ok": true,
+      "detail": "1200x820, spread 245"
+    },
+    {
+      "name": "id-dashboard: render 390px",
+      "ok": true,
+      "detail": "390x267, spread 243"
+    },
+    {
+      "name": "id-dashboard: static fallback renders",
+      "ok": true,
+      "detail": "spread 245"
+    },
+    {
+      "name": "connect: render 1200px",
+      "ok": true,
+      "detail": "1200x520, spread 241"
+    },
+    {
+      "name": "connect: render 390px",
+      "ok": true,
+      "detail": "390x169, spread 239"
+    },
+    {
+      "name": "connect: static fallback renders",
+      "ok": true,
+      "detail": "spread 241"
+    }
+  ]
+}

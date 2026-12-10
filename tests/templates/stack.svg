@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="stackTitle stackDesc">
+<title id="stackTitle">Suhail's technology universe — Python, Kotlin, JavaScript, TypeScript and more</title>
+<desc id="stackDesc">Twelve technologies orbit a central SMB monogram across three elliptical rings, with grouped stack cards for languages, interfaces, backend, systems and tools.</desc>
+<defs>
+<style>
+__FONTS__
+text{-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+.display{font-family:'Space Grotesk','Segoe UI',Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,monospace}
+.stack-node{transform-box:fill-box;transform-origin:center;animation:stackFloat 6.5s ease-in-out infinite}
+.stack-card{animation:stackIn .9s cubic-bezier(.16,.84,.28,1) both}
+.stack-card.c1{animation-delay:.25s}.stack-card.c2{animation-delay:.35s}.stack-card.c3{animation-delay:.45s}.stack-card.c4{animation-delay:.55s}
+.stack-ring{animation:stackDash 28s linear infinite}
+.stack-ring.r2{animation-duration:38s}.stack-ring.r3{animation-duration:48s}
+.stack-core{transform-box:view-box;transform-origin:405px 430px;animation:stackPulse 5s ease-in-out infinite}
+.stack-orbit-glow{animation:stackGlow 7s ease-in-out infinite alternate}
+@keyframes stackFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes stackDash{to{stroke-dashoffset:-600}}
+@keyframes stackIn{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:translateX(0)}}
+@keyframes stackPulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.04);opacity:1}}
+@keyframes stackGlow{from{opacity:.35}to{opacity:.75}}
+@media (prefers-reduced-motion: reduce){.stack-node,.stack-card,.stack-ring,.stack-core,.stack-orbit-glow,.stack-tracer{animation:none!important;display:none}.stack-ring{display:block}.stack-card{opacity:1}}
+</style>
+<radialGradient id="stackBlue" cx="20%" cy="10%" r="75%"><stop offset="0" stop-color="#247BFF" stop-opacity=".22"/><stop offset="1" stop-color="#247BFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="stackCrim" cx="95%" cy="90%" r="65%"><stop offset="0" stop-color="#FF354F" stop-opacity=".15"/><stop offset="1" stop-color="#FF354F" stop-opacity="0"/></radialGradient>
+<radialGradient id="stackCore" cx="40%" cy="30%" r="75%"><stop offset="0" stop-color="#1E293B"/><stop offset=".65" stop-color="#101827"/><stop offset="1" stop-color="#0A1020"/></radialGradient>
+<linearGradient id="stackStroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#247BFF" stop-opacity=".6"/><stop offset=".5" stop-color="#F8FAFC" stop-opacity=".1"/><stop offset="1" stop-color="#FF354F" stop-opacity=".45"/></linearGradient>
+<linearGradient id="stackBar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#247BFF"/><stop offset="1" stop-color="#FF354F"/></linearGradient>
+<linearGradient id="stackNameGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B9C6DB"/></linearGradient>
+<pattern id="stackDots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1" fill="#94A3B8" opacity=".14"/></pattern>
+<pattern id="stackGrid" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M52 0H0V52" fill="none" stroke="#C7D2FE" stroke-opacity=".035"/></pattern>
+<clipPath id="stackCardClip"><rect x="820" y="186" width="316" height="484" rx="18"/></clipPath>
+</defs>
+
+<rect width="1200" height="760" fill="#070B16"/>
+<rect width="1200" height="760" fill="url(#stackGrid)"/>
+<ellipse cx="130" cy="90" rx="620" ry="430" fill="url(#stackBlue)"/>
+<ellipse cx="1160" cy="720" rx="470" ry="380" fill="url(#stackCrim)"/>
+<rect width="1200" height="760" fill="url(#stackDots)" opacity=".55"/>
+
+<g>
+<rect x="64" y="38" width="34" height="34" rx="10" fill="#101827" stroke="url(#stackStroke)"/>
+<text x="81" y="59" text-anchor="middle" class="display" font-size="9.5" font-weight="700" fill="#F8FAFC">SMB</text>
+<text x="110" y="52" class="mono" font-size="8.2" letter-spacing="1.8" fill="#94A3B8">SUHAIL MAJID BUTT</text>
+<text x="110" y="64" class="mono" font-size="7.2" letter-spacing="1.2" fill="#7C8CA4">DEVELOPER / SCRIPT WRITER</text>
+</g>
+<text x="64" y="102" class="mono" font-size="9.2" letter-spacing="2.6" fill="#247BFF">03 — TECHNOLOGY UNIVERSE</text>
+<text x="60" y="144" class="display" font-size="40" font-weight="600" letter-spacing="-1.5" fill="url(#stackNameGrad)">Tools I actually ship with.</text>
+<text x="64" y="168" class="display" font-size="13" fill="#94A3B8">Mapped from my public repositories and day-to-day workflow.</text>
+<g text-anchor="end">
+<text x="1136" y="112" class="mono" font-size="7.8" letter-spacing="1.8" fill="#7C8CA4">ORBIT MAP</text>
+<text x="1136" y="132" class="display" font-size="18" font-weight="600" fill="#F8FAFC">12 nodes <tspan fill="#247BFF">/</tspan> 3 rings</text>
+<text x="1136" y="148" class="mono" font-size="7.2" letter-spacing="1" fill="#7C8CA4">CORE: SMB · LIVE MAP</text>
+</g>
+
+<circle cx="405" cy="430" r="335" fill="url(#stackBlue)" class="stack-orbit-glow" opacity=".35"/>
+
+<g transform="rotate(-6 405 430)">
+<ellipse class="stack-ring r1" cx="405" cy="430" rx="175" ry="78" fill="none" stroke="#F8FAFC" stroke-opacity=".15" stroke-width="1" stroke-dasharray="3 9"/>
+<ellipse cx="405" cy="430" rx="175" ry="78" fill="none" stroke="#247BFF" stroke-opacity=".07" stroke-width="1"/>
+<circle class="stack-tracer" r="3" fill="#F8FAFC" opacity=".9"><animateMotion dur="18s" begin="0s" repeatCount="indefinite"><mpath href="#stackInnerPath"/></animateMotion></circle>
+<path id="stackInnerPath" d="M230 430A175 78 0 1 0 580 430A175 78 0 1 0 230 430" fill="none" stroke="none"/>
+</g>
+<g transform="rotate(10 405 430)">
+<ellipse class="stack-ring r2" cx="405" cy="430" rx="265" ry="122" fill="none" stroke="#247BFF" stroke-opacity=".22" stroke-width="1" stroke-dasharray="2 12"/>
+<ellipse cx="405" cy="430" rx="265" ry="122" fill="none" stroke="#FF354F" stroke-opacity=".06" stroke-width="1"/>
+<circle class="stack-tracer" r="3.4" fill="#247BFF"><animateMotion dur="26s" begin="-8s" repeatCount="indefinite"><mpath href="#stackMidPath"/></animateMotion></circle>
+<path id="stackMidPath" d="M140 430A265 122 0 1 0 670 430A265 122 0 1 0 140 430" fill="none" stroke="none"/>
+</g>
+<g transform="rotate(-14 405 430)">
+<ellipse class="stack-ring r3" cx="405" cy="430" rx="350" ry="165" fill="none" stroke="#FF354F" stroke-opacity=".3" stroke-width="1" stroke-dasharray="32 160"/>
+<ellipse cx="405" cy="430" rx="350" ry="165" fill="none" stroke="#247BFF" stroke-opacity=".1" stroke-width="1"/>
+<circle class="stack-tracer" r="3.8" fill="#FF354F"><animateMotion dur="34s" begin="-18s" repeatCount="indefinite"><mpath href="#stackOuterPath"/></animateMotion></circle>
+<path id="stackOuterPath" d="M55 430A350 165 0 1 0 755 430A350 165 0 1 0 55 430" fill="none" stroke="none"/>
+</g>
+
+<g class="stack-core">
+<circle cx="405" cy="430" r="50" fill="url(#stackCore)" stroke="url(#stackStroke)" stroke-width="1.2"/>
+<circle cx="405" cy="430" r="59" fill="none" stroke="#247BFF" stroke-opacity=".22" stroke-width="1" stroke-dasharray="1 7"/>
+<circle cx="405" cy="430" r="68" fill="none" stroke="#FF354F" stroke-opacity=".12" stroke-width="1"/>
+<text x="405" y="434" text-anchor="middle" class="display" font-size="21" font-weight="700" letter-spacing="-1.2" fill="#F8FAFC">SMB</text>
+<text x="405" y="450" text-anchor="middle" class="mono" font-size="5.6" letter-spacing="1.7" fill="#94A3B8">CORE</text>
+</g>
+
+<g class="stack-node" style="animation-delay:0s">
+<circle cx="413" cy="508" r="25" fill="#0D1524" stroke="#3776AB" stroke-opacity=".75" stroke-width="1.2"/>
+<circle cx="413" cy="508" r="25" fill="#3776AB" opacity=".1"/>
+<g transform="translate(402 497)" fill="#F8FAFC" opacity=".95">{{ICON:python}}</g>
+<text x="413" y="546" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">Python</text>
+</g>
+<g class="stack-node" style="animation-delay:.5s">
+<circle cx="250" cy="407" r="25" fill="#0D1524" stroke="#7F52FF" stroke-opacity=".75" stroke-width="1.2"/>
+<circle cx="250" cy="407" r="25" fill="#7F52FF" opacity=".1"/>
+<g transform="translate(239 396)" fill="#F8FAFC" opacity=".95">{{ICON:kotlin}}</g>
+<text x="250" y="445" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">Kotlin</text>
+</g>
+<g class="stack-node" style="animation-delay:1s">
+<circle cx="552" cy="375" r="25" fill="#0D1524" stroke="#F7DF1E" stroke-opacity=".7" stroke-width="1.2"/>
+<circle cx="552" cy="375" r="25" fill="#F7DF1E" opacity=".08"/>
+<g transform="translate(541 364)" fill="#F8FAFC" opacity=".95">{{ICON:javascript}}</g>
+<text x="552" y="413" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">JavaScript</text>
+</g>
+
+<g class="stack-node" style="animation-delay:1.5s">
+<circle cx="666" cy="476" r="25" fill="#0D1524" stroke="#3178C6" stroke-opacity=".75" stroke-width="1.2"/>
+<circle cx="666" cy="476" r="25" fill="#3178C6" opacity=".1"/>
+<g transform="translate(655 465)" fill="#F8FAFC" opacity=".95">{{ICON:typescript}}</g>
+<text x="666" y="514" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">TypeScript</text>
+</g>
+<g class="stack-node" style="animation-delay:2s">
+<circle cx="361" cy="546" r="25" fill="#0D1524" stroke="#E34F26" stroke-opacity=".75" stroke-width="1.2"/>
+<circle cx="361" cy="546" r="25" fill="#E34F26" opacity=".1"/>
+<g transform="translate(350 535)" fill="#F8FAFC" opacity=".95">{{ICON:html5}}</g>
+<text x="361" y="584" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">HTML / CSS</text>
+</g>
+<g class="stack-node" style="animation-delay:2.5s">
+<circle cx="147" cy="374" r="25" fill="#0D1524" stroke="#FF3E00" stroke-opacity=".75" stroke-width="1.2"/>
+<circle cx="147" cy="374" r="25" fill="#FF3E00" opacity=".1"/>
+<g transform="translate(136 363)" fill="#F8FAFC" opacity=".95">{{ICON:svelte}}</g>
+<text x="147" y="412" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">Svelte</text>
+</g>
+<g class="stack-node" style="animation-delay:3s">
+<circle cx="449" cy="314" r="25" fill="#0D1524" stroke="#4285F4" stroke-opacity=".75" stroke-width="1.2"/>
+<circle cx="449" cy="314" r="25" fill="#4285F4" opacity=".1"/>
+<g transform="translate(438 303)" fill="#F8FAFC" opacity=".95">{{ICON:jetpackcompose}}</g>
+<text x="449" y="352" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">Compose</text>
+</g>
+
+<g class="stack-node" style="animation-delay:.8s">
+<circle cx="745" cy="345" r="25" fill="#0D1524" stroke="#009688" stroke-opacity=".8" stroke-width="1.2"/>
+<circle cx="745" cy="345" r="25" fill="#009688" opacity=".1"/>
+<g transform="translate(734 334)" fill="#F8FAFC" opacity=".95">{{ICON:fastapi}}</g>
+<text x="745" y="383" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">FastAPI</text>
+</g>
+<g class="stack-node" style="animation-delay:1.3s">
+<circle cx="548" cy="556" r="25" fill="#0D1524" stroke="#8FB8FF" stroke-opacity=".7" stroke-width="1.2"/>
+<circle cx="548" cy="556" r="25" fill="#247BFF" opacity=".1"/>
+<g transform="translate(537 545)" fill="#F8FAFC" opacity=".95">{{ICON:sqlite}}</g>
+<text x="548" y="594" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">SQLite</text>
+</g>
+<g class="stack-node" style="animation-delay:1.8s">
+<circle cx="154" cy="593" r="25" fill="#0D1524" stroke="#FCC624" stroke-opacity=".75" stroke-width="1.2"/>
+<circle cx="154" cy="593" r="25" fill="#FCC624" opacity=".08"/>
+<g transform="translate(143 582)" fill="#F8FAFC" opacity=".95">{{ICON:linux}}</g>
+<text x="154" y="631" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">Linux</text>
+</g>
+<g class="stack-node" style="animation-delay:2.3s">
+<circle cx="91" cy="423" r="25" fill="#0D1524" stroke="#F05032" stroke-opacity=".8" stroke-width="1.2"/>
+<circle cx="91" cy="423" r="25" fill="#F05032" opacity=".1"/>
+<g transform="translate(80 412)" fill="#F8FAFC" opacity=".95">{{ICON:git}}</g>
+<text x="91" y="461" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">Git</text>
+</g>
+<g class="stack-node" style="animation-delay:2.8s">
+<circle cx="472" cy="252" r="25" fill="#0D1524" stroke="#F8FAFC" stroke-opacity=".55" stroke-width="1.2"/>
+<circle cx="472" cy="252" r="25" fill="#FF354F" opacity=".1"/>
+<g transform="translate(461 241)" fill="#F8FAFC" opacity=".95">{{ICON:openai}}</g>
+<text x="472" y="218" text-anchor="middle" class="display" font-size="10" font-weight="600" fill="#CBD5E1">AI APIs</text>
+</g>
+
+<g class="stack-card c1">
+<rect x="820" y="186" width="316" height="112" rx="18" fill="#101827" fill-opacity=".78" stroke="url(#stackStroke)"/>
+<text x="842" y="214" class="mono" font-size="7.6" letter-spacing="1.7" fill="#247BFF">LANGUAGES</text>
+<text x="1114" y="214" text-anchor="end" class="mono" font-size="7" fill="#7C8CA4">01</text>
+<g class="mono" font-size="8.6" fill="#CBD5E1">
+<rect x="842" y="226" width="58" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="871" y="241" text-anchor="middle">Python</text>
+<rect x="908" y="226" width="54" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="935" y="241" text-anchor="middle">Kotlin</text>
+<rect x="970" y="226" width="80" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="1010" y="241" text-anchor="middle">JavaScript</text>
+<rect x="842" y="258" width="78" height="24" rx="12" fill="#247BFF" fill-opacity=".1" stroke="#247BFF" stroke-opacity=".24"/><text x="881" y="273" text-anchor="middle" fill="#8FB8FF">TypeScript</text>
+</g>
+</g>
+<g class="stack-card c2">
+<rect x="820" y="310" width="316" height="112" rx="18" fill="#101827" fill-opacity=".78" stroke="url(#stackStroke)"/>
+<text x="842" y="338" class="mono" font-size="7.6" letter-spacing="1.7" fill="#FF354F">INTERFACES</text>
+<text x="1114" y="338" text-anchor="end" class="mono" font-size="7" fill="#7C8CA4">02</text>
+<g class="mono" font-size="8.6" fill="#CBD5E1">
+<rect x="842" y="350" width="74" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="879" y="365" text-anchor="middle">HTML / CSS</text>
+<rect x="924" y="350" width="58" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="953" y="365" text-anchor="middle">Svelte</text>
+<rect x="990" y="350" width="70" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="1025" y="365" text-anchor="middle">Compose</text>
+<rect x="842" y="382" width="82" height="24" rx="12" fill="#FF354F" fill-opacity=".08" stroke="#FF354F" stroke-opacity=".2"/><text x="883" y="397" text-anchor="middle" fill="#FF8E9D">Material 3</text>
+</g>
+</g>
+<g class="stack-card c3">
+<rect x="820" y="434" width="316" height="112" rx="18" fill="#101827" fill-opacity=".78" stroke="url(#stackStroke)"/>
+<text x="842" y="462" class="mono" font-size="7.6" letter-spacing="1.7" fill="#247BFF">BACKEND &amp; DATA</text>
+<text x="1114" y="462" text-anchor="end" class="mono" font-size="7" fill="#7C8CA4">03</text>
+<g class="mono" font-size="8.6" fill="#CBD5E1">
+<rect x="842" y="474" width="64" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="874" y="489" text-anchor="middle">FastAPI</text>
+<rect x="914" y="474" width="60" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="944" y="489" text-anchor="middle">SQLite</text>
+<rect x="982" y="474" width="64" height="24" rx="12" fill="#247BFF" fill-opacity=".1" stroke="#247BFF" stroke-opacity=".24"/><text x="1014" y="489" text-anchor="middle" fill="#8FB8FF">AI APIs</text>
+<rect x="842" y="506" width="96" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="890" y="521" text-anchor="middle">REST / JSON</text>
+</g>
+</g>
+<g class="stack-card c4">
+<rect x="820" y="558" width="316" height="112" rx="18" fill="#101827" fill-opacity=".78" stroke="url(#stackStroke)"/>
+<text x="842" y="586" class="mono" font-size="7.6" letter-spacing="1.7" fill="#FF354F">SYSTEMS &amp; TOOLS</text>
+<text x="1114" y="586" text-anchor="end" class="mono" font-size="7" fill="#7C8CA4">04</text>
+<g class="mono" font-size="8.6" fill="#CBD5E1">
+<rect x="842" y="598" width="54" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="869" y="613" text-anchor="middle">Linux</text>
+<rect x="904" y="598" width="46" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="927" y="613" text-anchor="middle">Bash</text>
+<rect x="958" y="598" width="38" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="977" y="613" text-anchor="middle">Git</text>
+<rect x="1004" y="598" width="62" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="1035" y="613" text-anchor="middle">GitHub</text>
+<rect x="842" y="630" width="58" height="24" rx="12" fill="#F8FAFC" fill-opacity=".05" stroke="#F8FAFC" stroke-opacity=".09"/><text x="871" y="645" text-anchor="middle">Docker</text>
+<rect x="908" y="630" width="80" height="24" rx="12" fill="#FF354F" fill-opacity=".08" stroke="#FF354F" stroke-opacity=".2"/><text x="948" y="645" text-anchor="middle" fill="#FF8E9D">Playwright</text>
+</g>
+</g>
+
+<path d="M64 700H756" stroke="url(#stackBar)" stroke-width="1" opacity=".18"/>
+<g class="mono" font-size="7" letter-spacing="1.1" fill="#7C8CA4">
+<text x="64" y="718">ICONS: SIMPLE ICONS · CC0 1.0</text>
+<text x="756" y="718" text-anchor="end">VERIFIED FROM PUBLIC REPOSITORIES</text>
+</g>
+<text x="64" y="738" class="display" font-size="10.5" fill="#94A3B8">Python, Kotlin and JavaScript are my primary languages. The rest is context.</text>
+<text x="1136" y="738" text-anchor="end" class="mono" font-size="7" letter-spacing="1.1" fill="#7C8CA4">03 / 05</text>
+</svg>
